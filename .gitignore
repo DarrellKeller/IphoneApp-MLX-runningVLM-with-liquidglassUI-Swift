@@ -1,0 +1,16 @@
+.DS_Store
+DerivedData/
+build/
+.build/
+**/.build/
+.venv-mlx-vlm/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
