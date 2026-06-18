@@ -1,5 +1,10 @@
 # IphoneApp-MLX-runningVLM-with-liquidglassUI-Swift
 
+
+https://github.com/user-attachments/assets/d56836ce-32c6-4bbd-b04c-e150f55a9ceb
+
+
+
 IphoneApp-MLX-runningVLM-with-liquidglassUI-Swift is a SwiftUI iPhone prototype for running a local vision-language model with MLX. It supports text chat, photo library uploads, camera capture, streaming responses, and an iOS 26 Liquid Glass interface.
 
 The app is wired for local on-device inference with:
